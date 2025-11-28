@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free2ex Component Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .demo-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .demo-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-container">
+        <h1>Free2ex Web Component Demo</h1>
+        
+        <div class="demo-section">
+            <h2>Embedded Web Component:</h2>
+            <demo-web-component></demo-web-component>
+        </div>
+        
+        <div class="demo-section">
+            <h2>Multiple Instances:</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+                <demo-web-component></demo-web-component>
+                <demo-web-component></demo-web-component>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load the web component CSS -->
+    <link rel="stylesheet" href="./dist/demo-web-component.css">
+    
+    <!-- Load the web component -->
+    <script type="module" src="./dist/demo-web-component.js"></script>
+</body>
+</html>
